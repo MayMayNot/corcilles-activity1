@@ -1,0 +1,144 @@
+/* stylesheet */
+:root {
+    --cream: #FFF8F0;
+    --tan: #C08552;
+    --brown: #8C5A3C;
+    --dark: #4B2E2B;
+    --light: #bfa066;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--dark);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: var(--tan);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+}
+/*link styles*/
+nav a {
+    color: var(--dark);
+    text-decoration: none;
+    margin-left: 1rem;
+}
+nav a:hover {
+    color: var(--cream);
+}
+/*footer*/
+footer {
+    background-color: var(--dark);
+    color: var(--cream);
+    text-align: center;
+    padding: 1rem;
+}
+/*cards*/
+.cards {
+    display: flex;
+    gap: 1.5rem;
+    /*padding: 2rem;*/
+    /*border-radius: 10px;*/
+}
+.card {
+    background-color: var(--tan);
+    border: 2px solid var(--brown);
+    padding: 1rem;
+    /*border-radius: 10px;*/
+    transition: transform 0.3s ease;
+}
+.card img {
+    width: 100%;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+/*gallery*/
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    /*padding: 2rem;*/
+}
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+    height: 250px;
+    object-fit: cover;
+}
+/*hero*/
+.head img {
+    width: 200px;
+    border-radius: 10%;
+}
+.head {
+    text-align: center
+}
+/*table styles*/
+table {
+    border-collapse: collapse;
+    /*margin: 2rem;*/
+}
+th {
+    background-color: var(--brown);
+    color: var(--cream);
+    padding: 0.75rem 1.5rem;
+}
+td {
+    border: 1px solid var(--brown);
+    padding: 0.75rem 1.5rem;
+}
+/*form*/
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    padding: 2rem;
+}
+input, select, textarea {
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border: 2px solid var(--brown);
+}
+button {
+    background-color: var(--brown);
+    color: var(--cream);
+    padding: 0.75rem;
+    border: none;
+}
+button:hover {
+    background-color: var(--tan);
+}
+/*message height box for*/
+#message {
+    height: 120px;
+}
+/*diff view style*/
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+    .cards {
+        flex-direction: column;
+    }
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+/*figcaption*/
+figcaption { 
+    text-align: center; font-size: 0.9rem; 
+}
+.nextpage {
+    text-align: center;
+    margin-top: 2rem;
+}
